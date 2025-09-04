@@ -37,6 +37,7 @@ public class SpravaHer {
         for(Hra hra : hry){
             System.out.println("Název: " +hra.getNazev()+ " Cena: " +hra.getCena());
         }
+        System.out.println();
     }
 
 
@@ -45,6 +46,7 @@ public class SpravaHer {
         for(Hra hra : hry){
             System.out.println("Název: " +hra.getNazev()+ " Cena: " +hra.getCena());
         }
+        System.out.println();
     }
 
 

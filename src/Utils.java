@@ -7,7 +7,7 @@ public class Utils {
             System.out.print(c);
             System.out.flush();
             try {
-                Thread.sleep(40 + rnd.nextInt(80)); // náhodné zpoždění 20–100ms
+                Thread.sleep(50 + rnd.nextInt(100)); // náhodné zpoždění 40–80ms
             } catch (InterruptedException e) {
                 Thread.currentThread().interrupt();
             }

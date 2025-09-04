@@ -1,4 +1,5 @@
 import java.util.*;
+
 public class Hra {
     private String nazev;
     private int cena;

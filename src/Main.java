@@ -16,10 +16,10 @@ public class Main {
             System.out.println("4. vypsání a seřazení her podle názvu");
             System.out.println("5. vypnout program");
 
+
             switch (sc.nextInt()) {
                 case 1: {
                     hra.zadatHru(hry);
-
                 }
                 break;
 
@@ -32,10 +32,12 @@ public class Main {
                     hra.seraditPodleCeny(hry);
                 }
                 break;
+
                 case 4: {
                     hra.seraditPodleNazvu(hry);
                 }
                 break;
+
                 case 5: {
                     i=1;
                     Utils.vypisPomalene("System down");
@@ -46,6 +48,7 @@ public class Main {
                     Utils.vypisPomalene("1");
                 }
                 break;
+
                 default: {
 
                     System.err.println("špatně! ( ╯°□°）╯︵ ┻━┻");
